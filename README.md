@@ -11,6 +11,17 @@ Hi, I'm Isis, a software developer in Porto Alegre, Brazil. I work as a software
 
 **Python** is my main language. I am learning **COBOL and the mainframe**, and I want to use AI to understand and modernize systems that have been running for decades. I also create content about the journey.
 
+## Technologies
+
+<p align="center">
+  <img src="assets/stack-languages.svg" width="49%" alt="Languages: Python, SQL, JavaScript">
+  <img src="assets/stack-backend.svg" width="49%" alt="Back-end and data: FastAPI, Node.js, PostgreSQL, SQLite, Supabase">
+  <img src="assets/stack-ai.svg" width="49%" alt="AI and automation: Claude, GPT-4, MCP, n8n, WhatsApp">
+  <img src="assets/stack-mainframe.svg" width="49%" alt="Mainframe, learning now: COBOL, Mainframe">
+  <img src="assets/stack-frontend.svg" width="49%" alt="Front-end: HTML, CSS, React">
+  <img src="assets/stack-tools.svg" width="49%" alt="Tools: Git, GitHub, Linux, Vercel">
+</p>
+
 ## Projects
 
 <p align="center">

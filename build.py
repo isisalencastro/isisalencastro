@@ -5,6 +5,7 @@ Hollerith code that mainframes read. Text is converted to shapes, because
 GitHub does not load fonts inside images. Black and white, thin lines, no effects.
 """
 
+import re
 import sys
 from pathlib import Path
 
@@ -123,6 +124,38 @@ def card(title, lines, stack, art):
     return svg(600, 400, b, f"{title}: {' '.join(lines)}")
 
 
+def drawn(kind):
+    """SQL, COBOL and the mainframe have no logo of their own: simple 24 x 24 drawings."""
+    line = f'fill="none" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"'
+    if kind == "sql":
+        return f'<g {line}><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>'
+    if kind == "cobol":  # the word, punched in a card
+        holes = "".join(f'<rect x="{3.6 + i * 3.7:.1f}" y="{7.2 + (12, 11, *range(10)).index(r) * 1.05:.1f}" width="1.9" height="1"/>' for i, c in enumerate("COBOL") for r in punches(c))
+        return f'<path {line} d="M4 4H23V20.5H1V7Z"/><g fill="{INK}">{holes}</g>'
+    return f'<g {line}><rect x="3" y="1.5" width="8.5" height="21"/><rect x="12.5" y="1.5" width="8.5" height="21"/><path d="M5.5 6H9M5.5 9H9M15 6h3.5M15 9h3.5M15 12h3.5"/></g>'
+
+
+STACK = {
+    "languages": ("Languages", [("python", "Python"), ("sql", "SQL"), ("javascript", "JavaScript")]),
+    "backend": ("Back-end and data", [("fastapi", "FastAPI"), ("nodedotjs", "Node.js"), ("postgresql", "PostgreSQL"), ("sqlite", "SQLite"), ("supabase", "Supabase")]),
+    "ai": ("AI and automation", [("claude", "Claude"), ("openai", "GPT-4"), ("modelcontextprotocol", "MCP"), ("n8n", "n8n"), ("whatsapp", "WhatsApp")]),
+    "mainframe": ("Mainframe, learning now", [("cobol", "COBOL"), ("mainframe", "Mainframe")]),
+    "frontend": ("Front-end", [("html5", "HTML"), ("css", "CSS"), ("react", "React")]),
+    "tools": ("Tools", [("git", "Git"), ("github", "GitHub"), ("linux", "Linux"), ("vercel", "Vercel")]),
+}
+
+
+def stack(title, items):
+    b = f'<rect x="1" y="1" width="598" height="218" rx="10" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'
+    b += text(title, 36, 50, 26, INK, 700)[0] + f'<path d="M36 70H564" stroke="{INK}" stroke-width="1.5"/>'
+    for i, (slug, label) in enumerate(items):
+        x, file = 84 + i * 108, Path(__file__).parent / "icons" / f"{slug}.svg"
+        icon = f'<path fill="{INK}" d="{re.search(r'<path d="([^"]+)"', file.read_text())[1]}"/>' if file.exists() else drawn(slug)
+        b += f'<g transform="translate({x - 26} 96) scale({52 / 24:.4f})">{icon}</g>'
+        b += text(label, x, 186, 20, INK, 500, anchor="middle")[0]
+    return svg(600, 220, b, f"{title}: {', '.join(label for _, label in items)}")
+
+
 if __name__ == "__main__":
     for weight in (500, 700):
         fonts[weight] = instantiateVariableFont(TTFont(sys.argv[1]), {"wght": weight})
@@ -130,3 +163,5 @@ if __name__ == "__main__":
     (OUT / "banner.svg").write_text(banner())
     for slug, args in CARDS.items():
         (OUT / f"{slug}.svg").write_text(card(*args))
+    for slug, args in STACK.items():
+        (OUT / f"stack-{slug}.svg").write_text(stack(*args))
