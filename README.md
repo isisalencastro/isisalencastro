@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Isis Alencastro. Back-end, mainframe modernization and AI engineering"></picture>
+<img src="assets/banner.svg" width="100%" alt="Isis Alencastro. Back-end, mainframe modernization and AI engineering">
 
 <p align="center">
   <a href="https://isisalencastro.site/"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -14,10 +14,10 @@ Hi, I'm Isis, a software developer in Porto Alegre, Brazil. I work as a software
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/isisalencastro/farol"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/farol-dark.svg"><img src="assets/farol-light.svg" width="49%" alt="Farol: local search engine and MCP server for Markdown notes, weighted by how much each note can be trusted. Rust, SQLite, MCP."></picture></a>
-  <a href="https://github.com/isisalencastro/vagas-estagio-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/job-radar-dark.svg"><img src="assets/job-radar-light.svg" width="49%" alt="Job Radar: Python service that collects and deduplicates internship postings, scored by Claude and saved to Notion. Python, FastAPI, Claude API."></picture></a>
-  <a href="https://github.com/isisalencastro/ring-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ring-hub-dark.svg"><img src="assets/ring-hub-light.svg" width="49%" alt="RING Hub: self-hosted personal hub that AI agents can read and act on through MCP. Node.js, MCP, PWA."></picture></a>
-  <a href="https://github.com/isisalencastro/FamilyHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/familyhub-dark.svg"><img src="assets/familyhub-light.svg" width="49%" alt="FamilyHub: household app that runs on a server at home, with live updates between devices. Node.js, SQLite, React."></picture></a>
+  <a href="https://github.com/isisalencastro/farol"><img src="assets/farol.svg" width="49%" alt="Farol: local search engine and MCP server for Markdown notes, weighted by how much each note can be trusted. Rust, SQLite, MCP."></a>
+  <a href="https://github.com/isisalencastro/vagas-estagio-dev"><img src="assets/job-radar.svg" width="49%" alt="Job Radar: Python service that collects and deduplicates internship postings, scored by Claude and saved to Notion. Python, FastAPI, Claude API."></a>
+  <a href="https://github.com/isisalencastro/ring-hub"><img src="assets/ring-hub.svg" width="49%" alt="RING Hub: self-hosted personal hub that AI agents can read and act on through MCP. Node.js, MCP, PWA."></a>
+  <a href="https://github.com/isisalencastro/FamilyHub"><img src="assets/familyhub.svg" width="49%" alt="FamilyHub: household app that runs on a server at home, with live updates between devices. Node.js, SQLite, React."></a>
 </p>
 
 ## Focus
