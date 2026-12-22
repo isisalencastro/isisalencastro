@@ -1,24 +1,31 @@
-# Isis Alencastro
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Isis Alencastro. Back-end, mainframe modernization and AI engineering"></picture>
 
-Software developer in Porto Alegre, Brazil, building a career in **back-end**, **mainframe modernization** and **AI engineering**.
+<p align="center">
+  <a href="https://isisalencastro.site/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/isisalencastro/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@IsisAlencastro"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="mailto:alencastroisis@gmail.com"><b>Email</b></a>
+</p>
 
-I work as a software development intern at ADP Brazil Labs and study Computer Science at UniRitter. Python is my main language, and COBOL and the mainframe are what I am learning to modernize. I also create content about the journey.
+Hi, I'm Isis, a software developer in Porto Alegre, Brazil. I work as a software development intern at **ADP Brazil Labs** and study Computer Science at UniRitter.
 
-[Portfolio](https://isisalencastro.site/) · [LinkedIn](https://www.linkedin.com/in/isisalencastro/) · [YouTube](https://www.youtube.com/@IsisAlencastro) · [Email](mailto:alencastroisis@gmail.com)
+**Python** is my main language. I am learning **COBOL and the mainframe**, and I want to use AI to understand and modernize systems that have been running for decades. I also create content about the journey.
 
 ## Projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**Farol**](https://github.com/isisalencastro/farol) | Local search engine and MCP server for Markdown notes. It weighs results by how much each note can be trusted, with a public evaluation. | Rust, SQLite, embeddings, MCP |
-| [**Job Radar**](https://github.com/isisalencastro/vagas-estagio-dev) | Service that collects and deduplicates internship postings. Claude scores each new one and the good matches go to Notion. | Python, FastAPI, n8n, Claude API |
-| [**RING Hub**](https://github.com/isisalencastro/ring-hub) | Self-hosted personal hub that AI agents can read and act on through MCP, with scoped keys. | Node.js, MCP, PWA |
-| [**FamilyHub**](https://github.com/isisalencastro/FamilyHub) | Household app that runs on a server at home, with live updates between devices. | Node.js, SQLite, React, TypeScript |
+<p align="center">
+  <a href="https://github.com/isisalencastro/farol"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/farol-dark.svg"><img src="assets/farol-light.svg" width="49%" alt="Farol: local search engine and MCP server for Markdown notes, weighted by how much each note can be trusted. Rust, SQLite, MCP."></picture></a>
+  <a href="https://github.com/isisalencastro/vagas-estagio-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/job-radar-dark.svg"><img src="assets/job-radar-light.svg" width="49%" alt="Job Radar: Python service that collects and deduplicates internship postings, scored by Claude and saved to Notion. Python, FastAPI, Claude API."></picture></a>
+  <a href="https://github.com/isisalencastro/ring-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ring-hub-dark.svg"><img src="assets/ring-hub-light.svg" width="49%" alt="RING Hub: self-hosted personal hub that AI agents can read and act on through MCP. Node.js, MCP, PWA."></picture></a>
+  <a href="https://github.com/isisalencastro/FamilyHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/familyhub-dark.svg"><img src="assets/familyhub-light.svg" width="49%" alt="FamilyHub: household app that runs on a server at home, with live updates between devices. Node.js, SQLite, React."></picture></a>
+</p>
 
 ## Focus
 
-- **Now:** Python, SQL, COBOL and mainframe fundamentals
-- **Applied AI:** retrieval (RAG), MCP servers, agents and evaluation
-- **Direction:** using AI to understand and modernize legacy systems
+| Now | Applied AI | Direction |
+| --- | --- | --- |
+| Python, SQL, COBOL and mainframe fundamentals | Retrieval (RAG), MCP servers, agents and evaluation | Using AI to understand and modernize legacy systems |
 
-<sub>🇧🇷 Prefere em português? O [portfólio](https://isisalencastro.site/pt/) tem versão completa.</sub>
+<sub>The banner is a real punched card: each column is one letter in the code mainframes used to read. It is drawn in Python by <a href="build.py">build.py</a>.</sub>
+
+<sub>🇧🇷 Prefere em português? Veja o <a href="https://isisalencastro.site/pt/">portfólio</a>.</sub>
