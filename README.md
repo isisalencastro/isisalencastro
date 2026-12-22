@@ -15,7 +15,7 @@ Hi, I'm Isis, a software developer in Porto Alegre, Brazil. I work as a software
 
 <p align="center">
   <a href="https://github.com/isisalencastro/farol"><img src="assets/farol.svg" width="49%" alt="Farol: local search engine and MCP server for Markdown notes, weighted by how much each note can be trusted. Rust, SQLite, MCP."></a>
-  <a href="https://github.com/isisalencastro/vagas-estagio-dev"><img src="assets/job-radar.svg" width="49%" alt="Job Radar: Python app that collects and deduplicates internship postings, scores them with Claude and tracks each application. Python, FastAPI, Claude API."></a>
+  <a href="https://github.com/isisalencastro/vagas-estagio-dev"><img src="assets/job-radar.svg" width="49%" alt="Job Radar: Python app that collects and deduplicates internship postings, scores them with Claude and tracks each application. Python, FastAPI, SQLite, Claude API."></a>
   <a href="https://github.com/isisalencastro/ring-hub"><img src="assets/ring-hub.svg" width="49%" alt="RING Hub: self-hosted personal hub that AI agents can read and act on through MCP. Node.js, MCP, PWA."></a>
   <a href="https://github.com/isisalencastro/FamilyHub"><img src="assets/familyhub.svg" width="49%" alt="FamilyHub: household app that runs on a server at home, with live updates between devices. Node.js, SQLite, React."></a>
 </p>
@@ -28,4 +28,4 @@ Hi, I'm Isis, a software developer in Porto Alegre, Brazil. I work as a software
 
 <sub>The banner is a real punched card: each column is one letter in the code mainframes used to read. It is drawn in Python by <a href="build.py">build.py</a>.</sub>
 
-<sub>🇧🇷 Prefere em português? Veja o <a href="https://isisalencastro.site/pt/">portfólio</a>.</sub>
+<sub>Prefere em português? Veja o <a href="https://isisalencastro.site/pt/">portfólio</a>.</sub>
