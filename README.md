@@ -7,10 +7,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro.svg" width="560" alt="I turn everyday problems into software. Developer at ADP Brazil Labs, Computer Science student and content creator in Porto Alegre, Brazil."></picture>
 
 <p>
-  <a href="https://isisalencastro.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio.svg" width="110" alt="Portfolio"></picture></a>
-  <a href="https://www.linkedin.com/in/isisalencastro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin.svg" width="110" alt="LinkedIn"></picture></a>
-  <a href="https://www.youtube.com/@IsisAlencastro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube.svg" width="110" alt="YouTube"></picture></a>
-  <a href="mailto:alencastroisis@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email.svg" width="110" alt="Email"></picture></a>
+  <a href="https://isisalencastro.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio.svg" width="74" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/isisalencastro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin.svg" width="74" alt="LinkedIn"></picture></a>
+  <a href="https://www.youtube.com/@IsisAlencastro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube.svg" width="74" alt="YouTube"></picture></a>
+  <a href="mailto:alencastroisis@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email.svg" width="74" alt="Email"></picture></a>
 </p>
 
 <br>
