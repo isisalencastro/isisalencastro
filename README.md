@@ -2,9 +2,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png"><img src="assets/logo.png" width="150" alt="Isis Alencastro"></picture>
-
-<h3>Hi, I'm Isis.</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hi-dark.svg"><img src="assets/hi.svg" width="440" alt="Hi, I'm Isis."></picture>
 
 Software developer at ADP Brazil Labs, Computer Science student<br>and content creator in Porto Alegre, Brazil.
 
@@ -12,15 +10,15 @@ Software developer at ADP Brazil Labs, Computer Science student<br>and content c
 
 <br>
 
-<samp>· things I've built ·</samp>
+<samp>things I've built</samp>
 
-**[Farol](https://github.com/isisalencastro/farol)**<br><sub>search for your own notes that knows which ones can be trusted</sub>
+**[Farol](https://github.com/isisalencastro/farol)**<br>Search for your own notes that knows which ones can be trusted.
 
-**[Job Radar](https://github.com/isisalencastro/vagas-estagio-dev)**<br><sub>finds internship postings, scores each one and tracks the applications</sub>
+**[Job Radar](https://github.com/isisalencastro/vagas-estagio-dev)**<br>Finds internship postings, scores each one and tracks the applications.
 
-**[RING Hub](https://github.com/isisalencastro/ring-hub)**<br><sub>a personal hub that AI agents can read and act on, on your own computer</sub>
+**[RING Hub](https://github.com/isisalencastro/ring-hub)**<br>A personal hub that AI agents can read and act on, on your own computer.
 
-**[FamilyHub](https://github.com/isisalencastro/FamilyHub)**<br><sub>one place for everything in a household, on a server at home</sub>
+**[FamilyHub](https://github.com/isisalencastro/FamilyHub)**<br>One place for everything in a household, on a server at home.
 
 <br>
 
